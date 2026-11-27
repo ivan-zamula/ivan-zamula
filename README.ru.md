@@ -11,7 +11,7 @@
 - Бэкенд: Python, Django, DRF, FastAPI, Litestar, Flask, OpenCV, OR-Tools
 - Базы данных и хранилища: PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
 - Очереди и асинхронность: Kafka, Celery, RabbitMQ, Asyncio
-- AI / LLM: LangChain, RAG, API OpenAI и Claude, Airflow, Gradio
+- AI / LLM: LangChain, LangGraph, CrewAI, RAG, Codex, Orca, OpenAI and Claude APIs, Airflow, Gradio
 - DevOps: Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
 - Дополнительно изучаю: Java (Spring Boot, Junior+), Go (Junior)
 
