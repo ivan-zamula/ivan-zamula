@@ -11,7 +11,7 @@ I am a Python backend developer with 6+ years of commercial experience. I build 
 - Backend: Python, Django, DRF, FastAPI, Litestar, Flask, OpenCV, OR-Tools
 - Databases and storage: PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
 - Messaging and async: Kafka, Celery, RabbitMQ, Asyncio
-- AI / LLM: LangChain, RAG, OpenAI and Claude APIs, Airflow, Gradio
+- AI / LLM: LangChain, LangGraph, CrewAI, RAG, Codex, Orca, OpenAI and Claude APIs, Airflow, Gradio
 - DevOps: Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
 - Additional learning: Java (Spring Boot, Junior+), Go (Junior)
 
