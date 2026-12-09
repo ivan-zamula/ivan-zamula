@@ -8,19 +8,22 @@ I am a Python backend developer with 6+ years of commercial experience. I build 
 
 ## Tech stack
 
-- Backend: Python, Django, DRF, FastAPI, Litestar, Flask, OpenCV, OR-Tools
-- Databases and storage: PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
-- Messaging and async: Kafka, Celery, RabbitMQ, Asyncio
-- AI / LLM: LangChain, LangGraph, CrewAI, RAG, Codex, Orca, OpenAI and Claude APIs, Airflow, Gradio
-- DevOps: Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
-- Additional learning: Java (Spring Boot, Junior+), Go (Junior)
+- **Backend and REST APIs:** Python, Django, Django REST Framework, FastAPI, Litestar, Flask
+- **Databases, search, and storage:** PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
+- **Async processing and messaging:** asyncio, Kafka, RabbitMQ, Celery
+- **AI / LLM:** LangChain, LangGraph, CrewAI, RAG, MCP, OpenAI API, Claude API
+- **AI-assisted development:** Spec-Driven Development (SDD), GitHub Spec Kit, Codex, Orca, Claude Code, Cline
+- **Data pipelines and prototyping:** Apache Airflow, Gradio
+- **Computer vision, optimization, and simulation:** OpenCV, DEAP, OR-Tools, Salabim
+- **DevOps:** Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
+- Also studying Java (Spring Boot) and Go.
 
 ## Focus areas
 
-- RAG services for corporate search: connectors, Airflow pipelines and vector stores
-- AI agents (Cline, Claude Code) with CI/CD integration
-- Backend microservices for video analytics with OpenCV, Kafka and S3 / MinIO
-- Optimization and simulation with Salabim, OR-Tools, genetic algorithms and discrete models
+- Enterprise search with RAG: source connectors, Airflow pipelines, and vector stores.
+- Spec-driven development with AI agents: coordinating analyst, developer, and tester roles in Orca, verifying acceptance criteria, and integrating agents into CI/CD.
+- Video analytics backends: video processing with OpenCV, event streaming with Kafka, and storage in S3 / MinIO.
+- Optimization and simulation: DEAP, OR-Tools, Salabim.
 
 ## Languages
 

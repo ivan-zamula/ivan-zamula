@@ -8,19 +8,22 @@
 
 ## Стек технологий
 
-- Бэкенд: Python, Django, DRF, FastAPI, Litestar, Flask, OpenCV, OR-Tools
-- Базы данных и хранилища: PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
-- Очереди и асинхронность: Kafka, Celery, RabbitMQ, Asyncio
-- AI / LLM: LangChain, LangGraph, CrewAI, RAG, Codex, Orca, OpenAI and Claude APIs, Airflow, Gradio
-- DevOps: Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
-- Дополнительно изучаю: Java (Spring Boot, Junior+), Go (Junior)
+- **Backend и REST API:** Python, Django, Django REST Framework, FastAPI, Litestar, Flask
+- **Базы данных, поиск и хранение:** PostgreSQL, MySQL, Elasticsearch, Redis, Qdrant, S3 / MinIO
+- **Асинхронная обработка и очереди:** asyncio, Kafka, RabbitMQ, Celery
+- **AI / LLM:** LangChain, LangGraph, CrewAI, RAG, MCP, OpenAI API, Claude API
+- **Разработка с AI:** Spec-Driven Development (SDD), GitHub Spec Kit, Codex, Orca, Claude Code, Cline
+- **Пайплайны данных и прототипирование:** Apache Airflow, Gradio
+- **Компьютерное зрение, оптимизация и моделирование:** OpenCV, DEAP, OR-Tools, Salabim
+- **DevOps:** Docker, Kubernetes, GitLab CI, GitHub Actions, Prometheus, Grafana, Sentry
+- Дополнительно изучаю Java (Spring Boot) и Go.
 
 ## Основные направления
 
-- RAG-сервисы для корпоративного поиска: коннекторы, конвейеры Airflow и векторные хранилища
-- AI-агенты (Cline, Claude Code) с интеграцией в CI/CD
-- Бэкенд-микросервисы для видеоаналитики с OpenCV, Kafka и S3 / MinIO
-- Оптимизация и моделирование с Salabim, OR-Tools, генетическими алгоритмами и дискретными моделями
+- Корпоративный поиск с RAG: коннекторы к источникам данных, пайплайны Airflow и векторные хранилища.
+- Разработка по спецификациям с AI-агентами: координация аналитика, разработчика и тестировщика в Orca, проверка по критериям приемки, интеграция агентов в CI/CD.
+- Backend для видеоаналитики: обработка видео в OpenCV, обмен событиями через Kafka, хранение в S3 / MinIO.
+- Оптимизация и моделирование: DEAP, OR-Tools, Salabim.
 
 ## Языки
 
