@@ -1,6 +1,6 @@
 # Иван Замула — профиль GitHub (2026)
 
-[English](README.md) | [Русский](README.ru.md)
+[English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md)
 
 **Python Backend Developer** | 6+ лет | Интеграция AI/LLM
 
